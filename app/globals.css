@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--norux-color-foreground-primary);
+  background: var(--norux-color-background-canvas);
+  font-family: var(--norux-font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--norux-color-selection);
+}
+
+.not-found {
+  display: grid;
+  min-height: 100svh;
+  align-items: center;
+  padding: var(--norux-space-6);
+}
+
+.not-found__content {
+  width: min(100%, var(--norux-size-article-max));
+  margin: 0 auto;
+}
+
+.not-found__code {
+  margin: 0;
+  color: var(--norux-color-foreground-primary);
+  font-family: var(--norux-typography-display-lg-font-family);
+  font-size: clamp(88px, 24vw, 176px);
+  font-weight: var(--norux-typography-display-lg-font-weight);
+  letter-spacing: -0.075em;
+  line-height: 0.82;
+}
+
+.not-found__message {
+  margin-top: var(--norux-space-7);
+  padding-top: var(--norux-space-5);
+  border-top: var(--norux-border-width) solid var(--norux-color-border-subtle);
+}
+
+.not-found h1 {
+  margin: 0;
+  font-family: var(--norux-typography-heading-lg-font-family);
+  font-size: var(--norux-typography-heading-lg-font-size);
+  font-weight: var(--norux-typography-heading-lg-font-weight);
+  letter-spacing: var(--norux-typography-heading-lg-letter-spacing);
+  line-height: var(--norux-typography-heading-lg-line-height);
+}
+
+.not-found__message p {
+  max-width: 36ch;
+  margin: var(--norux-space-3) 0 var(--norux-space-5);
+  color: var(--norux-color-foreground-muted);
+  font-family: var(--norux-typography-body-lg-font-family);
+  font-size: var(--norux-typography-body-lg-font-size);
+  font-weight: var(--norux-typography-body-lg-font-weight);
+  letter-spacing: var(--norux-typography-body-lg-letter-spacing);
+  line-height: var(--norux-typography-body-lg-line-height);
+}
+
+.not-found a {
+  display: inline-flex;
+  min-height: var(--norux-size-control-touch);
+  align-items: center;
+  color: var(--norux-color-action-primary);
+  font-family: var(--norux-typography-label-md-font-family);
+  font-size: var(--norux-typography-label-md-font-size);
+  font-weight: var(--norux-typography-label-md-font-weight);
+  line-height: var(--norux-typography-label-md-line-height);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.not-found a:hover {
+  color: var(--norux-color-action-primary-hover);
+}
+
+.not-found a:active {
+  color: var(--norux-color-action-primary-active);
+}
+
+.not-found a:focus-visible {
+  border-radius: var(--norux-radius-sm);
+  outline: var(--norux-focus-width) solid var(--norux-color-focus-ring);
+  outline-offset: var(--norux-focus-offset);
+}
+
+@media (max-width: 480px) {
+  .not-found {
+    padding: var(--norux-space-5);
+  }
+
+  .not-found__message {
+    margin-top: var(--norux-space-6);
+  }
+
+  .not-found h1 {
+    font-size: var(--norux-typography-heading-md-font-size);
+    letter-spacing: var(--norux-typography-heading-md-letter-spacing);
+    line-height: var(--norux-typography-heading-md-line-height);
+  }
+}
