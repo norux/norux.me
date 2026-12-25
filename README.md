@@ -26,3 +26,7 @@ pnpm exec wrangler dev --local --ip 127.0.0.1 --port 8787 --inspector-port 9238
 `pnpm test:smoke https://norux.me`를 실행합니다.
 실패하면 Cloudflare에서 해당 커밋의 배포 상태와 Worker 로그를 확인합니다.
 운영 장애가 발생하면 직전 정상 Worker 버전으로 롤백하고 같은 검사를 반복합니다.
+
+새 체크아웃에서 Wrangler가 바로 실행되면 `build.command`가 누락된 Worker를 빌드합니다.
+기존 산출물이 있는 작업 폴더에서는 코드 변경 후 `pnpm build:cloudflare`를 다시 실행합니다.
+운영 트래픽을 바꾸지 않고 미리보기 버전을 올릴 때는 `pnpm run upload`를 사용합니다.
