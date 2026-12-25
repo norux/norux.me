@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 
-// OpenNext does not yet support the Node.js runtime used by Next.js 16 Proxy.
+// Keep Edge middleware while OpenNext support for Node.js Proxy is experimental.
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
